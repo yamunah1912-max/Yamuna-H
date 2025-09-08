@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #e6f0ff;
+      color: #333;
+    }
+    header {
+      background: #0059b3;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background: #004080;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #0059b3;
+      margin-bottom: 20px;
+    }
+    .skills {
+      max-width: 600px;
+    }
+    .skill {
+      margin-bottom: 15px;
+    }
+    .bar {
+      background: #ddd;
+      border-radius: 25px;
+      overflow: hidden;
+      height: 20px;
+    }
+    .progress {
+      height: 100%;
+      text-align: right;
+      padding-right: 5px;
+      color: white;
+      font-size: 12px;
+      border-radius: 25px;
+    }
+    .html { width: 90%; background: #e34c26; }
+    .css { width: 80%; background: #264de4; }
+    .js { width: 70%; background: #f0db4f; color: #000; }
+    .project {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      background: #0059b3;
+      color: white;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <p>Hi, I'm yamuna - Web Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am passionate about web development and creating projects using HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><div class="progress html">90%</div></div>
+      </div>
+      <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><div class="progress css">80%</div></div>
+      </div>
+      <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar"><div class="progress js">70%</div></div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e6f0ff;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #0059b3;
+    }
+    .project {
+      background: #fff;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      max-width: 600px;
+      text-align: center;
+    }
+    .project h3 {
+      margin-top: 0;
+    }
+    .view-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      background: #0059b3;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.3s, transform 0.2s;
+    }
+    .view-btn:hover {
+      background: #0366d6;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Projects</h1>
+
+  <div class="project">
+    <h3>To-Do List App</h3>
+    <p>A simple app to add, complete, and delete tasks.</p>
+    <a href="https://github.com/yourusername/todo-app" target="_blank" class="view-btn">View</a>
+  </div>
+
+  <div class="project">
+    <h3>Calculator</h3>
+    <p>A basic calculator built with HTML, CSS, and JavaScript.</p>
+    <a href="https://github.com/yourusername/calculator" target="_blank" class="view-btn">View</a>
+  </div>
+
+  <div class="project">
+    <h3>Weather App</h3>
+    <p>Shows live weather using API data.</p>
+    <a href="https://github.com/yourusername/weather-app" target="_blank" class="view-btn">View</a>
+  </div>
+
+</body>
+</html>
+
+
+
+<section id="education">
+  <h2>Education</h2>
+  <a href="education.html" class="view-btn">View Education</a>
+</section>
+
+
+
+<section id="skills">
+  <h2>Skills</h2>
+  <a href="skills.html" class="view-btn">View Skills</a>
+</section>
+
+
+
+<section id="social-media" style="text-align:center; margin-top:30px;">
+  <h2>social media</h2>
+
+  <a href="https://www.facebook.com/yourprofile" target="_blank" class="social-btn">Facebook</a>
+  <a href="https://www.instagram.com/yourprofile" target="_blank" class="social-btn">Instagram</a>
+  <a href="https://www.linkedin.com/in/yourprofile" target="_blank" class="social-btn">LinkedIn</a>
+  <a href="https://github.com/yourprofile" target="_blank" class="social-btn">GitHub</a>
+  <a href="https://www.youtube.com/channel/yourprofile" target="_blank" class="social-btn">YouTube</a>
+</section>
+
+
+
+
+<section id="hobbies" style="text-align:center; margin-top:30px;">
+  <h2>My Hobbies</h2>
+
+  <div class="hobby-card">
+    <h3>Photography</h3>
+    <p>Capturing moments and landscapes is my favorite pastime.</p>
+  </div>
+
+  <div class="hobby-card">
+    <h3>Music</h3>
+    <p>Listening to and playing music helps me relax and stay creative.</p>
+  </div>
+
+  <div class="hobby-card">
+     <h3><i class="fas fa-music"></i> Dance</h3>
+     <p>I love dancing in my free time and exploring different dance styles like hip-hop and classical.</p>
+  </div>
+</section>
+
+
+
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <!-- Contact Form -->
+  <form id="contactForm" style="max-width:500px; margin:auto;">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Your Name" required style="width:100%; padding:8px; margin:5px 0;"><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Your Email" required style="width:100%; padding:8px; margin:5px 0;"><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" placeholder="Your Message" required style="width:100%; padding:8px; margin:5px 0;" rows="5"></textarea><br>
+
+    <button type="submit" style="padding:10px 20px; background:#0059b3; color:white; border:none; border-radius:6px; cursor:pointer;">Send</button>
+  </form>
+
+  <!-- Your Direct Contact Info -->
+  <div style="text-align:center; margin-top:20px;">
+    <p>Email: yourname@example.com</p>
+    <p>Phone: +91 9876543210</p>
+  </div>
+</section>
+
+
+
+
+
+
+<section id="interactions" style="text-align:center; margin-top:30px;">
+  <h2>Interact with My Portfolio</h2>
+
+  <button id="likeBtn">👍 Like (<span id="likeCount">0</span>)</button>
+  <button id="dislikeBtn">👎 Dislike (<span id="dislikeCount">0</span>)</button>
+  <button id="subscribeBtn">🔔 Subscribe</button>
+  <button id="shareBtn">🔗 Share</button>
+
+  
+<section id="comments" style="max-width:600px; margin:auto; margin-top:30px;">
+  <h2>Comments</h2>
+
+  <!-- Input for new comment -->
+  <input type="text" id="commentInput" placeholder="Write a comment..." style="width:80%; padding:8px; border-radius:5px; border:1px solid #ccc;">
+  <button id="addCommentBtn" style="padding:8px 15px; margin-left:5px; background:#0059b3; color:white; border:none; border-radius:5px; cursor:pointer;">Post</button>
+
+  <!-- List of comments -->
+  <ul id="commentList" style="list-style:none; padding:0; margin-top:15px;"></ul>
+</section>
+
+
+
+<section id="advertisement" style="text-align:center; padding:30px 10px; background:#ffcc00;">
+  <h2>Special Announcement!</h2>
+  <div class="ad-box">
+    <p>Check out my latest project: <strong>Portfolio Redesign 2025</strong> 🚀</p>
+    <a href="projects.html" class="ad-btn">View Project</a>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+</section>
